@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Media & Canvas App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>Media & Canvas App</h1>
+
+<section>
+  <h2>Аудио</h2>
+  <audio id="audio" src="assets/audio/audio.mp3"></audio>
+  <button onclick="playAudio()">▶</button>
+  <button onclick="pauseAudio()">⏸</button>
+  <input type="range" min="0" max="1" step="0.01"
+         onchange="changeVolume(this.value)">
+</section>
+
+<section>
+  <h2>Видео</h2>
+  <video id="video" width="400" src="assets/video/video.mp4"></video>
+  <br>
+  <button onclick="video.play()">▶</button>
+  <button onclick="video.pause()">⏸</button>
+</section>
+
+<section>
+  <h2>Canvas Анимация</h2>
+  <canvas id="canvas" width="500" height="300"></canvas>
+</section>
+
+<section>
+  <h2>Обработка изображения</h2>
+  <input type="file" id="imageInput" accept="image/*">
+  <br><br>
+  <label>Яркость</label>
+  <input type="range" min="50" max="150" value="100" id="brightness">
+  <br><br>
+  <canvas id="imageCanvas" width="400" height="300"></canvas>
+  <br>
+  <button onclick="saveImage()">Сохранить изображение</button>
+</section>
+
+<script src="js/audio-video.js"></script>
+<script src="js/animation.js"></script>
+<script src="js/image-editor.js"></script>
+<script src="js/save-image.js"></script>
+
+</body>
+</html>
